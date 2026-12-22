@@ -604,7 +604,7 @@ Stopped tasks disappear from the API after a short time (about an hour), so chec
 | Learning curve | Low to medium | High | Low |
 | Control plane cost | None | Hourly fee per cluster | None |
 | Works outside AWS | No (the image does, the setup doesn't) | Yes, Kubernetes is standard | No |
-| Long-running process | Yes | Yes | No, 15 minutes at most per run |
+| Long-running process | Yes | Yes | No, 30 minutes at most per run (15 in older material) |
 | Choose when | You are on AWS and want containers with little work | You need the Kubernetes ecosystem or many clouds | Short, event-driven or rare work |
 
 ## 16. Common errors and fixes
