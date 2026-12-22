@@ -1,0 +1,13 @@
+# DevOps Notes
+
+My notes on DevOps and cloud, in my own words, with commands and examples.
+
+| Part | Topic | Folder | Status |
+|---|---|---|---|
+| 1 | Git | [`01-git/`](01-git/) | Not started |
+| 2 | DevOps roadmap | [`02-devops-roadmap/`](02-devops-roadmap/) | Not started |
+| 3 | Docker | [`03-docker/`](03-docker/) | Not started |
+| 4 | Kubernetes | [`04-kubernetes/`](04-kubernetes/) | Not started |
+| 5 | Amazon Web Services (AWS) | [`05-aws/`](05-aws/) | ECS and RDS done |
+| 6 | Microsoft Azure | [`06-azure/`](06-azure/) | Not started |
+| 7 | Google Cloud Platform | [`07-google-cloud/`](07-google-cloud/) | Not started |
